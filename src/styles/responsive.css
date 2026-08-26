@@ -1,0 +1,93 @@
+/* ==========================================================================
+   RESPONSIVE — tablet & mobile
+   ========================================================================== */
+
+@media (max-width: 1200px) {
+  .grid-stats { grid-template-columns: repeat(2, 1fr); }
+  .grid-2 { grid-template-columns: 1fr; }
+  .how-grid { grid-template-columns: repeat(2, 1fr); }
+  .hero { grid-template-columns: 1fr; }
+  .hero-hud { max-width: 340px; margin-top: var(--sp-6); }
+}
+
+@media (max-width: 980px) {
+  .app-shell { grid-template-columns: var(--sidebar-w-collapsed) 1fr; }
+  .sidebar { padding: var(--sp-4) var(--sp-2); }
+  .brand__name, .nav-link span, .nav-label, .status-chip span { display: none; }
+  .nav-link { justify-content: center; }
+  .nav-link.is-active::before { left: -8px; }
+  .feature-row, .feature-row--reverse .feature-row__copy { grid-template-columns: 1fr; order: 0; }
+  .feature-row { grid-template-columns: 1fr; }
+  .summary-strip--5 { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 860px) {
+  .landing-nav__links { display: none; }
+  .how-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 720px) {
+  .app-shell { grid-template-columns: 1fr; }
+  .sidebar { display: none; }
+
+  /* Bottom tab bar takes over on mobile */
+  .mobile-tabbar {
+    display: flex;
+    position: fixed;
+    bottom: 0; left: 0; right: 0;
+    z-index: 60;
+    background: rgba(10, 14, 21, 0.92);
+    backdrop-filter: blur(16px);
+    border-top: 1px solid var(--border-subtle);
+    padding: var(--sp-2) var(--sp-3) calc(var(--sp-2) + env(safe-area-inset-bottom));
+    justify-content: space-around;
+  }
+  .mobile-tabbar a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    font-family: var(--font-mono);
+    font-size: 9.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-muted);
+    padding: 6px 10px;
+    border-radius: var(--r-sm);
+  }
+  .mobile-tabbar a svg { width: 19px; height: 19px; }
+  .mobile-tabbar a.is-active { color: var(--blue-arc); }
+
+  .page-content { padding: var(--sp-4); padding-bottom: 96px; }
+  .topbar { padding: 0 var(--sp-4); }
+
+  .grid-stats { grid-template-columns: repeat(2, 1fr); }
+  .grid-missions { grid-template-columns: 1fr; }
+  .how-grid { grid-template-columns: 1fr; }
+  .summary-strip, .summary-strip--5 { grid-template-columns: 1fr 1fr; }
+
+  .hero { padding: var(--sp-7) var(--sp-4); }
+  .hero__ctas { flex-direction: column; }
+  .hero__ctas .btn { width: 100%; }
+  .hero__stats { gap: var(--sp-5); flex-wrap: wrap; }
+
+  .section { padding: var(--sp-7) var(--sp-4); }
+  .landing-nav { padding: var(--sp-3) var(--sp-4); }
+  .landing-nav__cta .btn--ghost { display: none; }
+
+  .field-row { grid-template-columns: 1fr; }
+  .modal { padding: var(--sp-5); }
+
+  .final-cta { margin: var(--sp-6) var(--sp-4); padding: var(--sp-6) var(--sp-5); }
+  .landing-footer { flex-direction: column; gap: var(--sp-3); text-align: center; }
+}
+
+@media (min-width: 721px) {
+  .mobile-tabbar { display: none; }
+}
+
+@media (max-width: 480px) {
+  .grid-stats { grid-template-columns: 1fr 1fr; }
+  .hero-hud { max-width: 260px; }
+  .hero-hud__tick { display: none; }
+}

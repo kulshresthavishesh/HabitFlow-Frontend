@@ -1,0 +1,86 @@
+/* ==========================================================================
+   HABITFLOW — DESIGN TOKENS
+   Command-center aesthetic: void black base, arc-reactor blue + signal red.
+   ========================================================================== */
+
+:root {
+  /* ---- Surface ---- */
+  --void: #05070a;
+  --bg-base: #0a0e15;
+  --bg-elevated: #0d1219;
+  --panel: #10151f;
+  --panel-alt: #151b26;
+  --panel-hover: #1a2130;
+
+  /* ---- Borders / glow ---- */
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-soft: rgba(255, 255, 255, 0.1);
+  --border-blue: rgba(47, 143, 255, 0.28);
+  --border-red: rgba(255, 59, 78, 0.28);
+
+  /* ---- Signal colors ---- */
+  --red-signal: #ff3b4e;
+  --red-signal-dim: #b5202f;
+  --red-glow: rgba(255, 59, 78, 0.45);
+
+  --blue-arc: #2f8fff;
+  --blue-arc-dim: #1c5fb0;
+  --blue-glow: rgba(47, 143, 255, 0.45);
+
+  --cyan: #00e5ff;
+  --cyan-glow: rgba(0, 229, 255, 0.4);
+
+  --success: #2ee6a8;
+  --success-glow: rgba(46, 230, 168, 0.35);
+  --warning: #ffb020;
+  --warning-glow: rgba(255, 176, 32, 0.35);
+  --danger: var(--red-signal);
+
+  /* ---- Text ---- */
+  --text-primary: #edf1f7;
+  --text-secondary: #8f9ab0;
+  --text-muted: #5c6478;
+  --text-on-accent: #05070a;
+
+  /* ---- Type ---- */
+  --font-display: "Space Grotesk", "Segoe UI", sans-serif;
+  --font-body: "Inter", "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "Consolas", monospace;
+
+  /* ---- Radii ---- */
+  --r-sm: 6px;
+  --r-md: 12px;
+  --r-lg: 18px;
+  --r-xl: 26px;
+  --r-full: 999px;
+
+  /* ---- Spacing scale ---- */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+  --sp-8: 64px;
+  --sp-9: 96px;
+
+  /* ---- Shadows ---- */
+  --shadow-panel: 0 8px 30px rgba(0, 0, 0, 0.45);
+  --shadow-panel-lg: 0 20px 60px rgba(0, 0, 0, 0.55);
+  --shadow-glow-blue: 0 0 24px var(--blue-glow);
+  --shadow-glow-red: 0 0 24px var(--red-glow);
+
+  /* ---- Motion ---- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 150ms;
+  --dur-med: 320ms;
+  --dur-slow: 600ms;
+
+  /* ---- Layout ---- */
+  --sidebar-w: 248px;
+  --sidebar-w-collapsed: 84px;
+  --topbar-h: 72px;
+  --content-max: 1360px;
+}

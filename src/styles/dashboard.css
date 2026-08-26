@@ -1,0 +1,62 @@
+/* ==========================================================================
+   DASHBOARD & INNER-PAGE SPECIFIC TWEAKS
+   ========================================================================== */
+
+.welcome-block h1 { font-size: 26px; }
+.welcome-block p { margin-top: 4px; font-size: 14px; }
+
+.today-panel {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: var(--sp-6);
+  padding: var(--sp-6);
+  align-items: center;
+}
+.today-panel__ring { padding: var(--sp-4) 0; }
+.today-panel__meta { display: flex; flex-direction: column; gap: var(--sp-4); }
+.today-panel__meta-row { display: flex; align-items: center; justify-content: space-between; }
+.today-panel__meta-item { display: flex; flex-direction: column; gap: 2px; }
+.today-panel__meta-value { font-family: var(--font-mono); font-size: 20px; font-weight: 700; }
+.today-panel__meta-label { font-family: var(--font-mono); font-size: 10.5px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.08em; }
+
+@media (max-width: 720px) {
+  .today-panel { grid-template-columns: 1fr; text-align: center; }
+  .today-panel__meta-row { justify-content: space-around; }
+}
+
+/* Habit management filter bar */
+.filter-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--sp-5);
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+}
+
+/* Weekly/monthly summary strip */
+.summary-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--sp-4);
+  margin-bottom: var(--sp-5);
+}
+.summary-strip--5 { grid-template-columns: repeat(5, 1fr); }
+
+.day-bars {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  height: 160px;
+  margin-top: var(--sp-4);
+}
+.day-bar { display: flex; flex-direction: column; align-items: center; gap: var(--sp-2); flex: 1; height: 100%; justify-content: flex-end; }
+.day-bar__track { width: 100%; max-width: 34px; background: var(--panel-alt); border-radius: var(--r-sm); flex-grow: 1; display: flex; align-items: flex-end; overflow: hidden; }
+.day-bar__fill { width: 100%; background: linear-gradient(180deg, var(--cyan), var(--blue-arc)); border-radius: var(--r-sm); transition: height 0.9s var(--ease-out); }
+.day-bar__label { font-family: var(--font-mono); font-size: 10.5px; color: var(--text-muted); }
+.day-bar__pct { font-family: var(--font-mono); font-size: 11px; color: var(--text-secondary); }
+
+@media (max-width: 720px) {
+  .summary-strip { grid-template-columns: 1fr 1fr; }
+}
